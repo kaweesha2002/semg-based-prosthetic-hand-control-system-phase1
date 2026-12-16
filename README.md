@@ -57,7 +57,9 @@ Design details and calculations: [hardware/afe](hardware/afe/README.md)
 
 ## Power supply
 
-![Power supply schematic](docs/images/power_supply.png)
+<p align="center">
+  <img src="docs/images/power_supply.png" alt="Power supply schematic" width="500">
+</p>
 
 Design details: [hardware/power](hardware/power/README.md)
 
