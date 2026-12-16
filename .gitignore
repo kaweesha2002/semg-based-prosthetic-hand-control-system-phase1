@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data & media (keep large / private files out)
+*.csv
+!hardware/**/bom.csv
+*.mp4
+*.mov
+*.mat
+*.pkl
+*.joblib
+*.ipynb
+
+# KiCad backups
+*-backups/
+*.kicad_prl
+fp-info-cache
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
