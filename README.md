@@ -4,7 +4,7 @@ Hardware and software for acquiring **surface electromyography (sEMG)** signals 
 
 > **Status:** Phase 1 is complete: the acquisition hardware and software (this repository), plus an offline gesture-classification pipeline developed as part of our ongoing research. Details of the pipeline will be released after publication.
 
-[![Live sEMG acquisition: click to watch the full demo on YouTube](docs/images/demo.gif)](https://youtu.be/4vYYio9K15M)
+[![Live sEMG acquisition: click to watch the full demo](docs/images/demo.gif)](https://youtu.be/4vYYio9K15M)
 
 ▶️ **[Watch the full demo video on YouTube](https://youtu.be/4vYYio9K15M)**
 
